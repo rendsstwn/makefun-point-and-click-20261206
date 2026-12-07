@@ -1,8 +1,8 @@
 # The Brass Conservatory of Vesper Lane
 
-[![make.fun rank](https://make.fun/api/competitions/best-point-and-click-game-20261206-2000/badge/rendsstwn/makefun-point-and-click-20261206/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun score](https://make.fun/api/competitions/best-point-and-click-game-20261206-2000/badge/rendsstwn/makefun-point-and-click-20261206/score.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun entries](https://make.fun/api/competitions/best-point-and-click-game-20261206-2000/badge/rendsstwn/makefun-point-and-click-20261206/entries.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rendsstwn/makefun-point-and-click-20261206/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/rendsstwn/makefun-point-and-click-20261206/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A complete, original point-and-click adventure that runs offline in a desktop browser.
 
